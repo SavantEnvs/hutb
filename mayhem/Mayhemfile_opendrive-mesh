@@ -1,0 +1,10 @@
+project: savantenvs/hutb
+target: opendrive-mesh
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/opendrive-mesh/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_opendrive_mesh
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/opendrive-mesh/opendrive-mesh.dict
+    timeout: 20
