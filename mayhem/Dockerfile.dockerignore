@@ -1,0 +1,14 @@
+# Build context for mayhem/Dockerfile: the FULL repo including .git (the grader uses the history);
+# only local build output of mayhem/build.sh (gitignored, recreated by the build) is left out.
+mayhem/build/
+fuzz_opendrive
+fuzz_opendrive-standalone
+fuzz_opendrive_mesh
+fuzz_opendrive_mesh-standalone
+fuzz_msgpack_rpc
+fuzz_msgpack_rpc-standalone
+**/__pycache__/
+fuzz_sensor_deserializer
+fuzz_sensor_deserializer-standalone
+fuzz_navigation
+fuzz_navigation-standalone
